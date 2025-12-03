@@ -32,13 +32,10 @@ const Header = ({ translations, lang, resumeLink = '#' }) => {
             <Download size={14} className="group-hover:animate-bounce" />
             {t.resumeBtn}
           </a>
-          <a 
-            href="mailto:jantarupan@gmail.com" 
-            className="px-4 py-2 rounded-full bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-400 hover:to-pink-400 text-white text-sm transition-all hover:scale-110 active:scale-95 font-medium flex items-center gap-2 shadow-lg shadow-purple-500/50 hover:shadow-purple-500/70 group"
-          >
-            <Mail size={14} className="group-hover:rotate-12 transition-transform" />
-            {t.contactBtn}
-          </a>
+          <div className="px-4 py-2 rounded-full bg-gradient-to-r from-purple-500 to-pink-500 text-white text-sm font-medium flex items-center gap-2 shadow-lg shadow-purple-500/50 cursor-default">
+            <Mail size={14} />
+            jantarupan@gmail.com
+          </div>
         </div>
 
       </div>
