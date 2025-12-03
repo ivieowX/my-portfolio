@@ -1,0 +1,33 @@
+# Security Policy
+
+## Reporting Security Issues
+If you discover a security vulnerability, please email: jantarupan@gmail.com
+
+## Security Measures Implemented
+
+### 1. Content Security Policy (CSP)
+- Restricts resource loading to trusted sources
+- Prevents XSS attacks
+- Blocks inline scripts (except where necessary)
+
+### 2. HTTP Security Headers
+- X-Frame-Options: DENY (prevents clickjacking)
+- X-Content-Type-Options: nosniff (prevents MIME type sniffing)
+- X-XSS-Protection: enabled
+- Referrer-Policy: strict-origin-when-cross-origin
+
+### 3. Code Security
+- No eval() or dangerous functions
+- Input sanitization on external data
+- Dependencies regularly updated
+- No console.log in production builds
+
+### 4. Performance Optimizations
+- Code splitting with React.lazy()
+- Memoization with useMemo/useCallback
+- Lazy loading images
+- Optimized animations (30fps cap)
+- Minified production builds
+
+## Last Updated
+December 3, 2025
